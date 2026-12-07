@@ -1,0 +1,35 @@
+/* Sunrise Cup — page chrome. The game itself is drawn on the canvas;
+   this file only centres it on a dawn-coloured page. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10142a;
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1b2340;
+  cursor: crosshair;
+}
+
+#fallback {
+  display: none;
+  color: #fff;
+  text-align: center;
+}
